@@ -15,7 +15,7 @@ const META: Record<string, Meta> = {
   contested: {
     label: "Contested",
     hint: "Sources or models diverge — see limitations",
-    cls: "border-transparent bg-[color:var(--warning)]/15 text-warning",
+    cls: "border-transparent bg-(--warning)/15 text-warning",
     Icon: Scale,
   },
   uncertain: {

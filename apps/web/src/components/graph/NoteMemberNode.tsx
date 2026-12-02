@@ -37,7 +37,7 @@ export function NoteMemberNode({ data }: NodeProps<GraphFlowNode>) {
   return (
     <div
       data-testid={`graph-node-${node.id}`}
-      className="relative w-[248px] rounded-md border-2 border-orange-600 bg-orange-50 px-3 py-2 text-left text-orange-950 shadow-sm transition-colors"
+      className="relative w-[248px] rounded-md border-2 border-orange-600 bg-orange-50 px-3 py-2 text-left text-orange-950 shadow-xs transition-colors"
     >
       <GraphNodeHandles />
       <div className="mb-1 flex items-center justify-between gap-2">

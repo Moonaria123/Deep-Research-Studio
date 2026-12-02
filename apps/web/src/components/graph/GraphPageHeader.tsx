@@ -16,7 +16,7 @@ export function GraphPageHeader({ icon, title, subtitle, badges, actions, status
         <div className="min-w-0">
           <h1 className="flex items-start gap-2 text-2xl font-bold text-text">
             {icon}
-            <span className="min-w-0 [overflow-wrap:anywhere]">{title}</span>
+            <span className="min-w-0 wrap-anywhere">{title}</span>
           </h1>
           <p className="mt-1 text-sm text-text-muted">{subtitle}</p>
         </div>

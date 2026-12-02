@@ -123,6 +123,8 @@ Deep Research Studio 把研究流程集中在一个本地 Web 应用中。你可
 
 ## 安装
 
+Web 界面和在线 Demo 需要 Chrome 或 Edge 111+、Safari 16.4+ 或 Firefox 128+。
+
 ### Windows 桌面客户端 Alpha
 
 [下载 Windows x64 安装包](https://github.com/Moonaria123/Deep-Research-Studio/releases/download/v1.1.0-alpha.3/Deep-Research-Studio_1.1.0-alpha.3_windows-x64-setup.exe) · [发布说明与哈希校验](https://github.com/Moonaria123/Deep-Research-Studio/releases/tag/v1.1.0-alpha.3)

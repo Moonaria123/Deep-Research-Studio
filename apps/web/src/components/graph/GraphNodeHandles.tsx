@@ -7,12 +7,12 @@ export function GraphNodeHandles() {
       <Handle
         type="target"
         position={Position.Left}
-        className="!h-2 !w-2 !border !border-slate-400 !bg-white !opacity-0"
+        className="h-2! w-2! border! border-slate-400! bg-white! opacity-0!"
       />
       <Handle
         type="source"
         position={Position.Right}
-        className="!h-2 !w-2 !border !border-slate-400 !bg-white !opacity-0"
+        className="h-2! w-2! border! border-slate-400! bg-white! opacity-0!"
       />
     </>
   );

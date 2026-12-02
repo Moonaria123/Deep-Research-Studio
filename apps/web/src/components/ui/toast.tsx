@@ -57,7 +57,7 @@ export function Toaster() {
   if (items.length === 0) return null;
   return (
     <div
-      className="fixed bottom-4 right-4 z-[60] flex w-80 flex-col gap-2"
+      className="fixed bottom-4 right-4 z-60 flex w-80 flex-col gap-2"
       role="region"
       aria-label="Notifications"
     >

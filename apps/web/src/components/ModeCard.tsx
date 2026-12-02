@@ -27,7 +27,7 @@ export function ModeCard({
       onClick={() => onSelect(mode)}
       className={cn(
         "flex flex-col items-start gap-2 rounded-md border bg-surface p-4 text-left shadow-card transition-colors focus-ring",
-        active ? "border-accent ring-1 ring-[color:var(--ring)]" : "border-border hover:border-border-strong",
+        active ? "border-accent ring-1 ring-(--ring)" : "border-border hover:border-border-strong",
       )}
     >
       <Icon className={cn("h-5 w-5", active ? "text-accent" : "text-text-muted")} aria-hidden />

@@ -329,7 +329,7 @@ export function ModelsManageDialog({ open, onOpenChange, provider, onChanged }: 
                   onChange={(e) => setSelectedUpstreamId(e.target.value)}
                   aria-label="Upstream models"
                   disabled={selectable.length === 0}
-                  className="h-9 min-w-[12rem] flex-1 rounded-md border border-border bg-surface px-2 text-sm text-text disabled:opacity-50"
+                  className="h-9 min-w-48 flex-1 rounded-md border border-border bg-surface px-2 text-sm text-text disabled:opacity-50"
                 >
                   {selectable.length === 0 ? (
                     <option value="">No selectable models</option>

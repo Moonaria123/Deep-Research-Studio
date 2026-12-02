@@ -58,7 +58,7 @@ export function SessionFilter({
         <ChevronDown className="h-4 w-4 text-text-faint" aria-hidden />
       </Button>
       {open ? (
-        <div className="absolute left-0 top-full z-20 mt-2 w-[320px] max-w-[calc(100vw_-_2rem)] rounded-md border border-border bg-bg p-3 shadow-lg">
+        <div className="absolute left-0 top-full z-20 mt-2 w-[320px] max-w-[calc(100vw-2rem)] rounded-md border border-border bg-bg p-3 shadow-lg">
           <div className="mb-3 flex items-center justify-between gap-2">
             <span className="text-xs font-semibold uppercase tracking-wide text-text-muted">{modeLabel}</span>
             <div className="flex gap-1">

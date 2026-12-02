@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 const API_TARGET = process.env.DEEPRESEARCH_API_URL || "http://127.0.0.1:8787";
 const licenceFiles = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"].map((fileName) => ({
   fileName,
-  source: readFileSync(path.resolve(__dirname, "../..", fileName), "utf8"),
+  source: readFileSync(path.resolve(import.meta.dirname, "../..", fileName), "utf8"),
 }));
 const attributionBanner = `/*!\n${licenceFiles[1].source.trim()}\nLicence: https://polyformproject.org/licenses/noncommercial/1.0.0\n*/`;
 
@@ -30,12 +30,12 @@ export default defineConfig(({ mode }) => ({
     },
   ],
   build: {
-    rollupOptions: { output: { banner: attributionBanner } },
+    rolldownOptions: { output: { banner: attributionBanner } },
   },
   resolve: {
     alias: {
-      "@/lib/api": path.resolve(__dirname, mode === "demo" ? "src/lib/demoApi.ts" : "src/lib/api.ts"),
-      "@": path.resolve(__dirname, "src"),
+      "@/lib/api": path.resolve(import.meta.dirname, mode === "demo" ? "src/lib/demoApi.ts" : "src/lib/api.ts"),
+      "@": path.resolve(import.meta.dirname, "src"),
     },
   },
   server: {

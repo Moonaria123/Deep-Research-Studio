@@ -103,7 +103,7 @@ export function SessionMemoryPanel() {
             <div className="mb-2 flex flex-wrap items-start justify-between gap-2">
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
-                  <h4 className="break-words text-sm font-semibold text-text">{group.session_title || "Untitled session"}</h4>
+                  <h4 className="wrap-break-word text-sm font-semibold text-text">{group.session_title || "Untitled session"}</h4>
                   {group.session_archived_at ? <Badge variant="default">Archived Session</Badge> : null}
                 </div>
                 <p className="mt-1 text-xs text-text-faint">
@@ -116,7 +116,7 @@ export function SessionMemoryPanel() {
             <ul className="space-y-2">
               {group.memories.map((memory) => (
                 <li key={memory.id} className="rounded-sm border border-border bg-bg-subtle px-3 py-2">
-                  <p className="line-clamp-4 break-words text-sm text-text-body" title={memory.content}>
+                  <p className="line-clamp-4 wrap-break-word text-sm text-text-body" title={memory.content}>
                     {memory.content}
                   </p>
                   <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
@@ -223,7 +223,7 @@ export function SessionMemoryPanel() {
       >
         {deleteTarget ? (
           <div className="space-y-4">
-            <p className="break-words text-sm text-text-body">{deleteTarget.content}</p>
+            <p className="wrap-break-word text-sm text-text-body">{deleteTarget.content}</p>
             <div className="flex justify-end gap-2">
               <Button type="button" variant="outline" onClick={() => setDeleteTarget(null)}>Cancel</Button>
               <Button

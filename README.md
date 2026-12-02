@@ -123,6 +123,8 @@ Pin, archive, restore, and continue research sessions.
 
 ## Install
 
+The Web app and hosted Demo require Chrome or Edge 111+, Safari 16.4+, or Firefox 128+.
+
 ### Windows desktop Alpha
 
 [Download the Windows x64 installer](https://github.com/Moonaria123/Deep-Research-Studio/releases/download/v1.1.0-alpha.3/Deep-Research-Studio_1.1.0-alpha.3_windows-x64-setup.exe) · [Release notes and checksums](https://github.com/Moonaria123/Deep-Research-Studio/releases/tag/v1.1.0-alpha.3)

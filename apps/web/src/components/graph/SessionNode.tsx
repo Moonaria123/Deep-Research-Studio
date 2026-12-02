@@ -30,7 +30,7 @@ export function SessionNode({ data }: NodeProps<GraphFlowNode>) {
   return (
     <div
       data-testid={`graph-node-${node.id}`}
-      className="relative w-[320px] rounded-md border-2 border-indigo-500 bg-indigo-50 px-4 py-3 text-left text-indigo-950 shadow-sm transition-colors"
+      className="relative w-[320px] rounded-md border-2 border-indigo-500 bg-indigo-50 px-4 py-3 text-left text-indigo-950 shadow-xs transition-colors"
     >
       <GraphNodeHandles />
       <div className="mb-2 flex items-center justify-between gap-3">

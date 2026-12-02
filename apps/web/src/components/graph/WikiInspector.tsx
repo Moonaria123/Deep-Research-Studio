@@ -145,10 +145,10 @@ export function WikiInspector({
           {quality ? <Badge variant="accent">{quality}</Badge> : null}
           {confidence ? <Badge>{confidence} confidence</Badge> : null}
         </div>
-        <h3 className="break-words text-base font-semibold text-text">{title}</h3>
+        <h3 className="wrap-break-word text-base font-semibold text-text">{title}</h3>
         {summary ? <p className="mt-2 text-sm text-text-muted">{summary}</p> : null}
         {conceptKey ? (
-          <p className="mt-2 break-words rounded-md border border-border bg-bg px-2 py-1.5 text-xs text-text-muted">
+          <p className="mt-2 wrap-break-word rounded-md border border-border bg-bg px-2 py-1.5 text-xs text-text-muted">
             Concept key: <span className="font-medium text-text">{conceptKey}</span>
           </p>
         ) : null}
@@ -178,7 +178,7 @@ export function WikiInspector({
           <p className="text-text-muted">No refresh timestamp is available.</p>
         )}
         {freshness?.snapshotGraphVersionId || freshness?.activeGraphVersionId ? (
-          <p className="break-words text-text-muted">
+          <p className="wrap-break-word text-text-muted">
             Snapshot graph {freshness.snapshotGraphVersionId || "unknown"} · Active graph {freshness.activeGraphVersionId || "unknown"}
           </p>
         ) : null}
@@ -280,7 +280,7 @@ export function WikiInspector({
       {sessionId ? (
         <div className="space-y-2 rounded-md border border-border bg-bg px-3 py-2 text-xs text-text">
           <h4 className="font-semibold uppercase text-text-faint">Source session</h4>
-          <p className="break-words text-sm font-medium text-text">{sessionLabel}</p>
+          <p className="wrap-break-word text-sm font-medium text-text">{sessionLabel}</p>
           <Button variant="outline" size="sm" onClick={() => onOpenSession(sessionId)}>
             Open source session
           </Button>

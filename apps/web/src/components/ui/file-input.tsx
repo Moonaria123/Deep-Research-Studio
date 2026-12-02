@@ -9,7 +9,7 @@ export const FileInput = React.forwardRef<HTMLInputElement, FileInputProps>(
   ({ className, fileName, disabled, ...props }, ref) => (
     <span
       className={cn(
-        "relative flex h-9 min-w-0 w-full items-center gap-3 rounded-sm border border-border bg-surface px-3 text-sm text-text-body focus-within:ring-2 focus-within:ring-[color:var(--ring)] focus-within:ring-offset-2 focus-within:ring-offset-[color:var(--bg)]",
+        "relative flex h-9 min-w-0 w-full items-center gap-3 rounded-sm border border-border bg-surface px-3 text-sm text-text-body focus-within:ring-2 focus-within:ring-(--ring) focus-within:ring-offset-2 focus-within:ring-offset-(--bg)",
         disabled && "opacity-50",
         className,
       )}

@@ -2,7 +2,7 @@ import type { Config } from "tailwindcss";
 
 /** Tailwind maps every color/radius to the CSS variables in src/index.css (design tokens). */
 export default {
-  darkMode: ['[data-theme="dark"]'],
+  darkMode: ["selector", '[data-theme="dark"]'],
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
   theme: {
     extend: {
