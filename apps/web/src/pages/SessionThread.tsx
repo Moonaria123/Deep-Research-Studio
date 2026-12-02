@@ -349,7 +349,7 @@ export function SessionThread() {
             <span className="my-1 w-px rounded-full bg-border transition-colors hover:bg-accent" aria-hidden />
           </div>
 
-          <aside className="min-w-0 rounded-md border border-border bg-surface/70 p-3 shadow-sm lg:min-w-[280px] lg:flex-1">
+          <aside className="min-w-0 rounded-md border border-border bg-surface/70 p-3 shadow-xs lg:min-w-[280px] lg:flex-1">
             <RunPanel
               runId={activeRunId}
               embedded

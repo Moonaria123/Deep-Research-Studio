@@ -1,6 +1,5 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@config "../tailwind.config.ts";
 
 html[data-demo="true"] input[type="password"],
 html[data-demo="true"] input[type="file"] {
@@ -91,10 +90,8 @@ html[data-demo="true"] input[type="password"] {
   }
 }
 
-@layer utilities {
-  .focus-ring {
-    @apply outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--bg)];
-  }
+@utility focus-ring {
+  @apply outline-hidden focus-visible:ring-2 focus-visible:ring-(--ring) focus-visible:ring-offset-2 focus-visible:ring-offset-(--bg);
 }
 
 @media (prefers-reduced-motion: reduce) {

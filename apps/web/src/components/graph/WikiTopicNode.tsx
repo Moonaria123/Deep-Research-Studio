@@ -55,7 +55,7 @@ export function WikiTopicNode(props: NodeProps<GraphFlowNode>) {
     <div
       data-testid={`graph-node-${node.id}`}
       className={cn(
-        "relative w-[248px] rounded-md border-2 px-3 py-2 text-left shadow-sm transition-colors",
+        "relative w-[248px] rounded-md border-2 px-3 py-2 text-left shadow-xs transition-colors",
         props.data.selected || props.data.highlighted ? "shadow-md" : "",
       )}
       style={{

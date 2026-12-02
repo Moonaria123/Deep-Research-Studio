@@ -15,7 +15,7 @@ export function HubNode({ data }: NodeProps<GraphFlowNode>) {
     <div
       data-testid={`graph-node-${data.graphNode.id}`}
       className={cn(
-        "relative grid h-[92px] w-[132px] place-items-center rounded-full border-2 px-3 text-center shadow-sm transition-colors",
+        "relative grid h-[92px] w-[132px] place-items-center rounded-full border-2 px-3 text-center shadow-xs transition-colors",
         isMemory ? "border-rose-500 bg-rose-50 text-rose-950" : "border-cyan-600 bg-cyan-50 text-cyan-950",
         expanded ? "ring-2 ring-accent/45" : "",
       )}

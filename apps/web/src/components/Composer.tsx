@@ -607,7 +607,7 @@ export function Composer({
                     placeholder="One extra multi-search query per line"
                     aria-label="Extra subqueries"
                     rows={3}
-                    className="min-h-20 w-full resize-y rounded-md border border-border bg-surface px-3 py-2 text-sm text-text outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    className="min-h-20 w-full resize-y rounded-md border border-border bg-surface px-3 py-2 text-sm text-text outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
                   />
                 </label>
               </div>

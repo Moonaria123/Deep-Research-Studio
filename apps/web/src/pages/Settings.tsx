@@ -465,7 +465,7 @@ export function Settings() {
               <label className="flex items-start gap-3">
                 <input
                   type="checkbox"
-                  className="mt-1 h-4 w-4 accent-[color:var(--accent)]"
+                  className="mt-1 h-4 w-4 accent-(--accent)"
                   checked={deepCheckpoint.auto_checkpoint_enabled}
                   onChange={(event) =>
                     setDeepCheckpoint({

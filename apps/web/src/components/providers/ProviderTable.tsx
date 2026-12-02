@@ -76,7 +76,7 @@ export function ProviderTable({
                     </div>
                   )}
                 </TD>
-                <TD className="max-w-[14rem] truncate text-xs text-text-muted">{p.base_url || "—"}</TD>
+                <TD className="max-w-56 truncate text-xs text-text-muted">{p.base_url || "—"}</TD>
                 <TD>
                   {p.has_key ? (
                     <Badge variant="success">

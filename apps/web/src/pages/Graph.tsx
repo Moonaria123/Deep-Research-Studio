@@ -1625,7 +1625,7 @@ export function Graph() {
         <div
           role="status"
           aria-label="Graph build progress"
-          className="rounded-md border border-border bg-surface/95 px-3 py-2 text-xs text-text shadow-sm"
+          className="rounded-md border border-border bg-surface/95 px-3 py-2 text-xs text-text shadow-xs"
         >
           <span className="font-medium">{status?.last_build_job?.stage ?? "queued"}</span>
           <span className="ml-2 text-text-muted">{formatPercent(status?.last_build_job?.progress)}</span>
@@ -1640,7 +1640,7 @@ export function Graph() {
         <div
           role="status"
           aria-label="Wiki refresh progress"
-          className="rounded-md border border-border bg-surface/95 px-3 py-2 text-xs text-text shadow-sm"
+          className="rounded-md border border-border bg-surface/95 px-3 py-2 text-xs text-text shadow-xs"
         >
           <span className="font-medium">Wiki · {wikiJob?.stage ?? "queued"}</span>
           <span className="ml-2 text-text-muted">{formatPercent(wikiJob?.progress)}</span>
@@ -1653,7 +1653,7 @@ export function Graph() {
       id: "wiki-focus",
       interactive: true,
       node: (
-        <div role="status" aria-label="Wiki branch focus" className="flex items-center gap-2 rounded-md border border-accent/40 bg-surface/95 px-3 py-2 text-xs text-text shadow-sm">
+        <div role="status" aria-label="Wiki branch focus" className="flex items-center gap-2 rounded-md border border-accent/40 bg-surface/95 px-3 py-2 text-xs text-text shadow-xs">
           <span>{query.trim() ? "Branch focus is suspended while searching." : "Showing one Wiki branch."}</span>
           <Button variant="outline" size="sm" onClick={clearWikiFocus}>Return to full map</Button>
         </div>
@@ -1664,7 +1664,7 @@ export function Graph() {
     overlayItems.push({
       id: "wiki-refresh-job-error",
       node: (
-        <div role="status" aria-label="Wiki refresh failed" className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs text-text shadow-sm">
+        <div role="status" aria-label="Wiki refresh failed" className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs text-text shadow-xs">
           <span className="block font-medium text-warning">Wiki refresh failed</span>
           <span className="mt-1 block text-text-muted">
             {wikiJobErrorCode}
@@ -1702,7 +1702,7 @@ export function Graph() {
     overlayItems.push({
       id: "cross-link-notice",
       node: (
-        <div role="status" className="rounded-md border border-border bg-surface/95 px-3 py-2 text-left text-xs text-text shadow-sm">
+        <div role="status" className="rounded-md border border-border bg-surface/95 px-3 py-2 text-left text-xs text-text shadow-xs">
           <span className="block font-medium">{crossLinkNotice.title}</span>
           <span className="mt-1 block text-text-muted">{crossLinkNotice.detail}</span>
         </div>
@@ -1713,7 +1713,7 @@ export function Graph() {
     overlayItems.push({
       id: "graph-rebuild-error",
       node: (
-        <div role="status" className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs text-text shadow-sm">
+        <div role="status" className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs text-text shadow-xs">
           <span className="block font-medium text-warning">Graph rebuild did not start</span>
           <span className="mt-1 block text-text-muted">{rebuildError}</span>
         </div>
@@ -1724,7 +1724,7 @@ export function Graph() {
     overlayItems.push({
       id: "wiki-refresh-error",
       node: (
-        <div role="status" className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs text-text shadow-sm">
+        <div role="status" className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs text-text shadow-xs">
           <span className="block font-medium text-warning">Wiki refresh did not start</span>
           <span className="mt-1 block text-text-muted">{wikiRefreshError}</span>
         </div>
@@ -1915,7 +1915,7 @@ export function Graph() {
                       {nodeAttrRows(selectedNode).map(([key, value]) => (
                         <div key={key} className="min-w-0 text-xs">
                           <span className="block font-medium text-text-muted">{key}</span>
-                          <span className="block break-words text-text-body">{value}</span>
+                          <span className="block wrap-break-word text-text-body">{value}</span>
                         </div>
                       ))}
                     </CardContent>

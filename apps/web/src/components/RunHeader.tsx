@@ -72,7 +72,7 @@ export function RunHeader({
         </div>
       </div>
       <Badge variant="accent">{MODE_LABEL[mode]}</Badge>
-      <h1 className="break-words text-2xl font-bold text-text">{title}</h1>
+      <h1 className="wrap-break-word text-2xl font-bold text-text">{title}</h1>
       {meta && <p className="text-sm text-text-muted">{meta}</p>}
     </div>
   );
