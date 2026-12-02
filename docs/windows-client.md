@@ -55,7 +55,7 @@ Saved reports, sessions, imports and credentials remain in the profile.
 
 ## Build from source
 
-Use 64-bit Windows, Python 3.12, Node.js 22, Rust/MSVC and the Windows SDK. From
+Use 64-bit Windows, Python 3.12, Node.js 22.12 or later (22.x), Rust/MSVC and the Windows SDK. From
 the repository root:
 
 ```powershell
